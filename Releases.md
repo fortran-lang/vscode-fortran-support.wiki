@@ -1,0 +1,1 @@
+Store the release notes for each version
